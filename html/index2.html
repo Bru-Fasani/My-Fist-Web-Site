@@ -1,0 +1,498 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Serenidade Lilás | Inspiração Roxa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f5f0ff 0%, #e9d9ff 100%);
+            font-family: 'Segoe UI', system-ui, -apple-system, 'Poppins', 'Roboto', 'Helvetica Neue', sans-serif;
+            color: #2e1a4a;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* container principal respiração */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+        }
+
+        /* ========= cabeçalho suave ========= */
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0 1.5rem 0;
+            border-bottom: 2px solid rgba(156, 106, 222, 0.3);
+            margin-bottom: 2rem;
+        }
+
+        .logo h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #7c3aed, #c084fc);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        .logo p {
+            font-size: 0.85rem;
+            color: #6b46a0;
+            font-weight: 500;
+            margin-top: 0.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+            .nav-links a {
+                text-decoration: none;
+                font-weight: 600;
+                color: #4a2c6d;
+                transition: 0.2s;
+                font-size: 1.05rem;
+                padding: 0.3rem 0;
+                border-bottom: 2px solid transparent;
+            }
+
+                .nav-links a:hover {
+                    color: #8b5cf6;
+                    border-bottom-color: #c084fc;
+                }
+
+        /* ========= hero ========= */
+        .hero {
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(2px);
+            border-radius: 3rem;
+            padding: 2.5rem 2rem;
+            margin: 1rem 0 3rem 0;
+            box-shadow: 0 12px 28px rgba(107, 70, 193, 0.12);
+            border: 1px solid rgba(209, 175, 255, 0.7);
+        }
+
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .hero-text {
+            flex: 2;
+            min-width: 240px;
+        }
+
+            .hero-text h2 {
+                font-size: 2.6rem;
+                font-weight: 700;
+                color: #4c1d95;
+                line-height: 1.2;
+                margin-bottom: 1rem;
+            }
+
+            .hero-text .highlight {
+                background: linear-gradient(120deg, #d9c6ff, #c4a5fe);
+                padding: 0.1rem 0.4rem;
+                border-radius: 1rem;
+                display: inline-block;
+            }
+
+            .hero-text p {
+                font-size: 1.2rem;
+                color: #3b2a4f;
+                margin-bottom: 1.8rem;
+            }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #8b5cf6;
+            color: white;
+            font-weight: 600;
+            padding: 0.8rem 1.8rem;
+            border-radius: 40px;
+            text-decoration: none;
+            transition: 0.2s;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #a78bfa;
+            color: #5b21b6;
+        }
+
+        .btn:hover {
+            background-color: #7c3aed;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(107, 70, 193, 0.25);
+        }
+
+        .btn-outline:hover {
+            background-color: #ede9fe;
+            border-color: #7c3aed;
+            color: #4c1d95;
+        }
+
+        .hero-image {
+            flex: 1;
+            background: linear-gradient(135deg, #d8b4fe, #b473f0);
+            border-radius: 2rem;
+            padding: 1rem;
+            text-align: center;
+            min-width: 180px;
+            box-shadow: 0 12px 20px rgba(126, 34, 206, 0.2);
+        }
+
+            .hero-image .emoji-big {
+                font-size: 6rem;
+                display: block;
+                line-height: 1;
+            }
+
+            .hero-image p {
+                font-weight: 500;
+                color: #2d1b42;
+                background: rgba(255,255,240,0.7);
+                border-radius: 30px;
+                padding: 0.3rem;
+                margin-top: 0.5rem;
+            }
+
+        /* ========= cards / seção principal ========= */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem 0;
+            color: #5b2e8e;
+            border-left: 7px solid #b77cff;
+            padding-left: 1.2rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .card {
+            background: rgba(255, 252, 255, 0.85);
+            backdrop-filter: blur(4px);
+            border-radius: 2rem;
+            padding: 1.8rem 1.5rem;
+            transition: all 0.25s ease;
+            border: 1px solid #e6d5ff;
+            box-shadow: 0 8px 18px rgba(116, 66, 200, 0.08);
+        }
+
+            .card:hover {
+                transform: translateY(-6px);
+                background: white;
+                border-color: #c7adff;
+                box-shadow: 0 20px 30px -12px rgba(91, 46, 142, 0.2);
+            }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #653bac;
+        }
+
+        .card p {
+            color: #3d2c53;
+            margin-bottom: 1rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e9d6ff;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #6b21a5;
+        }
+
+        /* seção de citação / destaque */
+        .quote-section {
+            background: linear-gradient(120deg, #e2d1ff, #cfb5ff);
+            border-radius: 2.5rem;
+            padding: 2rem 2rem;
+            margin: 3rem 0;
+            text-align: center;
+            box-shadow: 0 6px 14px rgba(96, 53, 156, 0.15);
+        }
+
+            .quote-section blockquote {
+                font-size: 1.6rem;
+                font-weight: 500;
+                color: #311b54;
+                max-width: 80%;
+                margin: 0 auto;
+                quotes: "“" "”" "‘" "’";
+            }
+
+                .quote-section blockquote::before {
+                    content: "“";
+                    font-size: 3rem;
+                    vertical-align: middle;
+                    color: #7a4bcb;
+                }
+
+                .quote-section blockquote::after {
+                    content: "”";
+                    font-size: 3rem;
+                    vertical-align: bottom;
+                    color: #7a4bcb;
+                }
+
+        .quote-author {
+            margin-top: 1rem;
+            font-weight: 600;
+            color: #452474;
+        }
+
+        /* rodapé elegante */
+        footer {
+            margin-top: 3rem;
+            background: #2c1a47e6;
+            border-radius: 2rem 2rem 0 0;
+            padding: 2rem 2rem 1.5rem;
+            color: #ebdcff;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #e9cfff;
+        }
+
+        .footer-col p, .footer-col a {
+            color: #cdb5f0;
+            text-decoration: none;
+            line-height: 1.7;
+        }
+
+            .footer-col a:hover {
+                color: white;
+                text-decoration: underline;
+            }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #6d5293;
+            padding-top: 1.2rem;
+            font-size: 0.85rem;
+            color: #cbb9ec;
+        }
+
+        /* responsividade adicional */
+        @media (max-width: 750px) {
+            .container {
+                padding: 1rem 1.2rem;
+            }
+
+            .hero-text h2 {
+                font-size: 1.9rem;
+            }
+
+            .top-bar {
+                flex-direction: column;
+                gap: 0.8rem;
+                align-items: flex-start;
+            }
+
+            .quote-section blockquote {
+                font-size: 1.2rem;
+                max-width: 100%;
+            }
+
+            .btn-group .btn {
+                padding: 0.6rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- cabeçalho suave com navegação (links âncora sem JS) -->
+        <div class="top-bar">
+            <div class="logo">
+                <h1>✨ Lavanda<span style="color:#b77cff;">&</span>Lilás</h1>
+                <p>tons de tranquilidade e essência criativa</p>
+            </div>
+            <div class="nav-links">
+                <a href="#">🌿 Início</a>
+                <a href="#servicos">🌸 Serviços</a>
+                <a href="#inspiracao">🪷 Inspiração</a>
+                <a href="#contato">📬 Contato</a>
+            </div>
+        </div>
+
+        <!-- hero principal -->
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Desperte a <span class="highlight">magia violeta</span> <br> em cada detalhe</h2>
+                    <p>Um espaço pensado para nutrir a alma com cores suaves, elegância e harmonia. Design aconchegante e experiências que acalmam a mente.</p>
+                    <div class="btn-group">
+                        <a href="#" class="btn">Explorar universo lilás</a>
+                        <a href="#" class="btn btn-outline">Galeria das tonalidades</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="emoji-big">🔮🪻</div>
+                    <p>vibração lavanda</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- seção serviços cards (âncora) -->
+        <div id="servicos">
+            <h2 class="section-title">🌸 Nossos toques roxos</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🪄✨</div>
+                    <h3>Consultoria Criativa</h3>
+                    <p>Paletas roxas personalizadas para sua marca, site ou projeto pessoal. Harmonia entre ameixa, alfazema e violeta.</p>
+                    <span class="tag">cores com propósito</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🧘🏽‍♀️🌸</div>
+                    <h3>Bem-estar & Meditação</h3>
+                    <p>Sessões visuais de relaxamento com cromoterapia lilás. Ambientes inspirados na calma do entardecer roxo.</p>
+                    <span class="tag">autocuidado</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🖌️🎨</div>
+                    <h3>Arte Floral Violeta</h3>
+                    <p>Arranjos digitais e moodboards com lavanda, orquídeas e tons de ametista. Exclusivo para amantes da suavidade.</p>
+                    <span class="tag">natureza lilás</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- bloco de destaque / inspiração (âncora) -->
+        <div id="inspiracao">
+            <h2 class="section-title">🪷 Luz e inspiração</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🌙💜</div>
+                    <h3>Crepúsculo Violeta</h3>
+                    <p>A cor do mistério que acalma e encoraja a criatividade. Tons profundos que trazem serenidade ao entardecer.</p>
+                    <span class="tag">#purpleaesthetic</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎭🦄</div>
+                    <h3>Fantasia Lilás</h3>
+                    <p>Ilustrações, texturas e paisagens oníricas que misturam magia e suavidade. Mergulhe no mundo dos sonhos.</p>
+                    <span class="tag">sonho lúcido</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📖🍇</div>
+                    <h3>Literatura Lavanda</h3>
+                    <p>Recomendações de livros com capas arroxeadas e poesias que tocam a sensibilidade da alma.</p>
+                    <span class="tag">versos em roxo</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- citação elegante em tom lírico -->
+        <div class="quote-section">
+            <blockquote>
+                O lilás é a cor da intuição, da nobreza silenciosa que floresce mesmo na penumbra.
+            </blockquote>
+            <div class="quote-author">— Gabriela Mistral (espírito lavanda)</div>
+            <p style="margin-top: 0.8rem; font-style: italic; color:#4c2f70;">✦ cada tom roxo carrega uma história de transformação ✦</p>
+        </div>
+
+        <!-- galeria simples de imagens decorativas sem JS, apenas HTML/CSS -->
+        <div style="margin: 2rem 0 1rem;">
+            <h2 class="section-title">🪻 Paleta viva </h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1.5rem;">
+                <div style="background: #cbb2fe; border-radius: 28px; padding: 1rem 1.2rem; width: 130px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 2rem;">🍇</div>
+                    <strong>Uva escura</strong><br>#6b46a0
+                </div>
+                <div style="background: #d9c2ff; border-radius: 28px; padding: 1rem 1.2rem; width: 130px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 2rem;">🌸</div>
+                    <strong>Lavanda</strong><br>#b794f4
+                </div>
+                <div style="background: #ecdfff; border-radius: 28px; padding: 1rem 1.2rem; width: 130px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 2rem;">🪻</div>
+                    <strong>Glicínia</strong><br>#c9b1ff
+                </div>
+                <div style="background: #aa7eff; border-radius: 28px; padding: 1rem 1.2rem; width: 130px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 2rem;">🔮</div>
+                    <strong>Ametista</strong><br>#9d65ff
+                </div>
+            </div>
+        </div>
+
+        <!-- rodapé com informações e âncora de contato -->
+        <footer id="contato">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🌙 Serenidade Lilás</h4>
+                    <p>onde o roxo encontra seu lugar de paz.<br> Projetos visuais e inspirações sem pressa.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>📬 contato sereno</h4>
+                    <p>✉️ ola@lavandaestudio.com</p>
+                    <p>📞 +55 (11) 98877-6644</p>
+                    <p>📍 Jardim das Violetas, SP</p>
+                </div>
+                <div class="footer-col">
+                    <h4>♾️ navegação</h4>
+                    <p><a href="#">início</a></p>
+                    <p><a href="#servicos">serviços</a></p>
+                    <p><a href="#inspiracao">inspiração</a></p>
+                    <p><a href="#contato">contato</a></p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Lavanda & Lilás — Todos os tons de roxo reservados. Feito com carinho e tons violetas.
+            </div>
+        </footer>
+    </div>
+    <!-- sem JavaScript, apenas HTML e CSS puro -->
+</body>
+</html>
